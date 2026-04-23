@@ -1,0 +1,300 @@
+#Programming
+#PythonLearning
+#Elementary
+y=45
+x=20
+#Math
+print(x+y)
+print(x+4)
+print(y-x)
+print(x*2)
+print(x**2)
+print(y/x)
+print(y//x)
+print(x%7)
+#Print
+print('hello')
+print('he\tl\nl\'\"o')
+print('hello\
+      im koorosh')
+print('sum is', 7/2)
+print('display "hi"')
+print("display 'hi'")
+print("""This is a triple quoted
+string that spans two lines""")
+#Input
+name=input('what is your name?')
+print('you are',name)
+A=int(input('enter first number'))
+B=int(input('enter second number'))
+print(A+B)
+#If
+if(A>=5):
+    print('A is bigger than 5')
+if(A<5):
+    print('A is smaller than 5')
+#Type
+print(type(7))
+print(type(7.6))
+print(type('W'))
+print(type('salam'))
+#VariablesRefertoObjects
+print(x)
+x += 3
+print(x)
+#IfStatement
+grade=int(input('please enter your grade'))
+if (grade >= 75) :
+    print('PASSED')
+#IfElseStatement
+grade=int(input('please enter your grade'))
+if (grade >= 75) :
+    print('PASSED')
+else:
+    print('FAILED')
+#IfElifElseStatement
+grade=int(input('please enter your grade'))
+if (grade >= 90) :
+    print('A')
+elif (grade >= 80) :
+    print('B')
+elif (grade >= 70) :
+    print('C')
+else:
+    print('F')
+#WhileStatement
+meghdar=5
+while meghdar<150 :
+    print(meghdar)
+    meghdar=meghdar*2
+#ForStatement
+ #Ex1
+for harf in 'kalame' :
+    print(harf,end='  ')
+ #Ex2
+print('\n')
+for adad in range(7) :
+    print(adad,end=' & ')
+#BreakInForStatement
+for numb in range(100):
+    if numb==12:
+        break
+    print(numb,end=' ')
+#ContinueInForStatement
+for numb in range(11):
+    if numb==6:
+        continue
+    print(numb,end=' ')
+#Range
+for number in range(5,10):
+    print(number,end='')
+print('\n')
+for number in range(0,10,2):
+    print(number,end='')
+print('\n')
+for number in range(10,0,-2):
+    print(number,end='')
+#BooleanOperator
+#And #Or #Not
+a=10
+b=20
+c=30
+if b>a and c>b :
+    print('+And')
+if a > c and c > b:
+    print('+And')
+else:
+    print('-And')
+if b>a or a>b :
+    print('+Or')
+if a > c or b > c:
+    print('+Or')
+else:
+    print('-Or')
+if not b==30:
+    print('+Not')
+if not c==30:
+    print('+Not')
+else :
+    print('-Not')
+#Function
+ #Ex1
+def tavan(adad):
+    return adad ** 2
+print(tavan(4))
+ #Ex2
+def ezaf(a, b):
+    return a + b
+print(ezaf('5', 'bar salam dadam'))
+ #Ex3
+def bishtarin(v1, v2, v3):
+    bishine = v1
+    if v2 > bishine:
+        bishine = v2
+    if v3 > bishine:
+        bishine = v3
+    return bishine
+print(bishtarin(13, 50, 47))
+#Min #Max
+print(min(4,17,6,3,25))
+print(max(4,17,6,3,25))
+#List
+a=[20,10,30,40,60]
+print(a[0])
+print(a[4])
+print(a[-1])
+print(sum(a)) #Sum
+print(len(a)) #Len
+print(sorted(a)) #Sort
+a[4]= 50 #Mutable
+a += [70] #AddToList
+b=[90,100,120]
+c = a+b #Concatenating
+print(a)
+print(c)
+print(list(enumerate(a))) #Enumerate
+#Tuple
+a = ('koorosh','erfan','abol')
+print(a)
+print(a[0])
+print(a[-1])
+print(len(a)) #Len
+a += ('abbas','vakil') #AddToTuple
+b = ('saman',) #Concatenating
+c = [17,13]
+c += (14,15,16) #AddTupleToList
+print(a)
+print(a+b)
+print(c)
+print(tuple(enumerate(a))) #Enumerate
+#Dictionary
+freaky_friends ={'Koorosh':'AghayeSiah','Erfan':'AghayeSifid'}
+print(freaky_friends)
+print(freaky_friends['Koorosh'])
+freaky_friends['Vakili'] = ('AghayeSoorati') #AddToDictionary
+print(freaky_friends)
+del freaky_friends['Vakili'] #DeleteFromDictionary
+print(freaky_friends)
+print(freaky_friends.keys()) #DictionaryKeys
+print(freaky_friends.values()) #DictionaryValues
+freaky_friends.update(Vakili='Aghayesoorati') #AddToDictionary
+print(freaky_friends)
+freaky_friends.update(Vakili='AghayeSoorati') #ChangeInDictionary
+print(freaky_friends)
+freaky_friends.clear() #ClearDictionary
+print(freaky_friends)
+#Set
+colors = {'Red','Green','Blue'}
+colors.add('Yellow') #AddToSet
+colors.remove('Red') #RemoveFromSet
+colors.discard('Blue') #RemoveFromSet
+colors.pop() #RemoveRandomFromSet
+print(colors)
+colors.clear() #ClearSet
+print(colors)
+#MathInSet
+a={1,3,5}
+b={2,3,4}
+c={7,8,9}
+print(a|b) #Ejtema
+print(a.union(b))
+print(a&b) #Eshterak
+print(a.intersection(b))
+print(a-b) #Tafazol
+print(a.difference(b))
+print(a^b) #TafazolMotegharen
+print(a.symmetric_difference(b))
+print(a.isdisjoint(b)) #Tamayoz
+print(a.isdisjoint(c))
+#String
+a = '>'
+a *= 5
+print(a)
+print('hello worled'.capitalize())
+print('hello worled'.title())
+b = 'ma ye ekip darim be esme freakyfrien'
+print('ekip'in b)
+print('koorosh'in b)
+print('erfan'not in b)
+print(b.replace('ekip','gorooh'))
+#File
+ #open&writing
+with open('freaky friends.txt',mode='w') as users:
+    users.write('450 Vakil 1382\n')
+    users.write('200 Yousef 1382\n')
+    users.write('300 Koorosh 1381\n')
+    users.write('400 Abbas 1381\n')
+    users.write('500 Abol 1381\n')
+ #open&reading
+with open('freaky friends.txt',mode='r') as users:
+    print(f'{'Dong':<10}{'Name':<10}{'SalTavalod':>10}')
+    for record in users :
+        Dong,Name,SalTavalod = record.split()
+        print(f'{Dong:<10}{Name:<10}{SalTavalod:>10}')
+ #rename
+import os
+os.rename('freaky friends.txt','FreakyFriends')
+#Map
+a = map(int,input().split())
+print(list(a))
+def sq(x): #Map
+    return x*x
+print(list(map(sq,a)))
+print(list(reversed(a))) #Rev(type1)
+print(a[::-1])  #Rev(type2)
+#Split
+a = 'abbas abol vakil koorosh'
+b = a.split()
+print(b)
+#Modules
+      #Collections
+from collections import Counter
+n = [1,2,2,3,4,4,4]
+print(Counter(n))
+      #CryptographyModules
+      #Csv
+      #Datetime
+      #Decimal
+from decimal import Decimal
+amount = 112.31
+print(f'{amount:.4f}')
+print(f'{amount:>20.4f}')
+a = Decimal('5')
+b = Decimal('2.5')
+c = a + b
+print(c)
+      #Doctest
+      #Json
+      #Math
+import math
+print(math.sin(0)) #Sin
+print(math.cos(0)) #Cos
+print(math.tan(0)) #Tan
+print(math.pow(10,2)) #^
+print(math.sqrt(100)) #Squarte
+print(math.log(2.718282)) #Log
+print(math.log10(100)) #Log10
+print(math.exp(1)) #e^x
+print(math.fabs(-20)) #||
+print(math.fmod(9,2)) #%
+print(math.ceil(9.2)) #RoundsToBigger
+print(math.floor(9.2)) #RoundsToSmaller
+      #Os
+      #Profile,Pstats,Timeit
+      #Random
+import random
+for adadtasadofi in range(10):
+    print(random.randrange(1,50),end=' ')
+      #Re
+      #Sqlite3
+      #Webbrowser
+      #Statistics
+import statistics
+a = [5, 20, 40]
+print(statistics.mean(a))  # Mean
+print(statistics.median(a))  # Median
+print(statistics.mode(a))  # Mode
+      #String
+      #Sys
+      #Tkinter
+      #Turtle
